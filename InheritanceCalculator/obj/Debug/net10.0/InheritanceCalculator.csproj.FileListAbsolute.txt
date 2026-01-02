@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/bin/Debug/net10.0/InheritanceCalculator
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/bin/Debug/net10.0/InheritanceCalculator.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/bin/Debug/net10.0/InheritanceCalculator.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/bin/Debug/net10.0/InheritanceCalculator.dll
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/bin/Debug/net10.0/InheritanceCalculator.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.dll
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/refint/InheritanceCalculator.dll
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/InheritanceCalculator.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/InheritanceCalculator/InheritanceCalculator/obj/Debug/net10.0/ref/InheritanceCalculator.dll
